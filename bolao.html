@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Missão Oscar 2026 - O Palpite do Agente</title>
+</head>
+<body>
+    <header>
+        <h1>Portal Oscar 2026</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">A Missão em Recife</a></li>
+                <li><a href="indicados.html">Dossiê de Categorias</a></li>
+                <li><a href="analise.html">Dados Técnicos</a></li>
+                <li><a href="bolao.html">O Palpite do Agente</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h2>Participe do Bolão Oscar 2026</h2>
+        
+        <form>
+            <fieldset>
+                <legend>Dados Pessoais</legend>
+                
+                <label for="nome">Nome completo:</label>
+                <input type="text" id="nome" name="nome" required>
+                <br><br>
+                
+                <label for="email">E-mail:</label>
+                <input type="email" id="email" name="email" required>
+                <br><br>
+                
+                <label for="senha">Código de Acesso:</label>
+                <input type="password" id="senha" name="senha" required>
+                <br><br>
+                
+                <label for="data">Data que assistiu ao filme:</label>
+                <input type="date" id="data" name="data">
+                <br><br>
+                
+                <label for="cidade">Cidade de Origem:</label>
+                <input type="text" id="cidade" name="cidade" list="cidades">
+                <datalist id="cidades">
+                    <option value="Recife">
+                    <option value="Maceió">
+                    <option value="Rio de Janeiro">
+                    <option value="São Paulo">
+                </datalist>
+            </fieldset>
+            
+            <fieldset>
+                <legend>Palpites</legend>
+                
+                <label for="categoria">Categoria de maior interesse:</label>
+                <select id="categoria" name="categoria">
+                    <option value="filme">Melhor Filme</option>
+                    <option value="direcao">Melhor Direção</option>
+                    <option value="ator">Melhor Ator</option>
+                    <option value="atriz">Melhor Atriz</option>
+                </select>
+                <br><br>
+                
+                <p>Ator favorito ao prêmio:</p>
+                <input type="radio" id="wagner" name="ator" value="wagner">
+                <label for="wagner">Wagner Moura</label><br>
+                <input type="radio" id="timothee" name="ator" value="timothee">
+                <label for="timothee">Timothée Chalamet</label><br>
+                <input type="radio" id="michael" name="ator" value="michael">
+                <label for="michael">Michael B. Jordan</label><br>
+                <input type="radio" id="leonardo" name="ator" value="leonardo">
+                <label for="leonardo">Leonardo DiCaprio</label><br>
+                <input type="radio" id="ethan" name="ator" value="ethan">
+                <label for="ethan">Ethan Hawke</label>
+                <br><br>
+                
+                <p>Atriz favorita ao prêmio:</p>
+                <input type="radio" id="jessie" name="atriz" value="jessie">
+                <label for="jessie">Jessie Buckley</label><br>
+                <input type="radio" id="emma" name="atriz" value="emma">
+                <label for="emma">Emma Stone</label><br>
+                <input type="radio" id="kate" name="atriz" value="kate">
+                <label for="kate">Kate Hudson</label><br>
+                <input type="radio" id="renate" name="atriz" value="renate">
+                <label for="renate">Renate Reinsve</label><br>
+                <input type="radio" id="rose" name="atriz" value="rose">
+                <label for="rose">Rose Byrne</label>
+                <br><br>
+                
+                <label for="confianca">Confiança na vitória brasileira:</label>
+                <input type="range" id="confianca" name="confianca" min="0" max="100" value="50">
+                <br><br>
+                
+                <label for="justificativa">Justificativa:</label><br>
+                <textarea id="justificativa" name="justificativa" rows="4" cols="50" placeholder="Explique por que o Brasil merece ganhar o Oscar..."></textarea>
+            </fieldset>
+            
+            <br>
+            <button type="submit">Enviar</button>
+        </form>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Portal Oscar 2026</p>
+        <time datetime="2026-03-15">15 de março de 2026</time>
+        <address>
+            <a href="mailto:contato@oscar2026.com">contato@oscar2026.com</a>
+        </address>
+    </footer>
+</body>
+</html>
